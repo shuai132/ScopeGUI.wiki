@@ -19,10 +19,10 @@ ScopeMCU.bin(hex): STM32F103C8Tx
 ## 截图
 
 * 1kHz的测试信号（一）
-![image](img/1kHz_5kFs_2048fn.png)
+![image](img/1kHz_5kFs_2048Fn.png)
 
 * 1kHz的测试信号（二）
-![image](img/1kHz_5kFs_240fn.png)
+![image](img/1kHz_5kFs_512Fn.png)
 
 * 空气中的50Hz信号(用手摸着PA0)
 ![image](img/50Hz.png)
