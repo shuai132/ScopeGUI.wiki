@@ -16,7 +16,7 @@ ScopeGUI.exe: Windows
 ScopeMCU.bin(hex): STM32F103C8Tx
 ```
 
-## 截图
+## 截图（不一定是最新的，更新见最后章节）
 
 * 1kHz的测试信号（一）
 ![image](img/1kHz_5kFs_2048Fn.png)
@@ -35,3 +35,7 @@ ScopeMCU.bin(hex): STM32F103C8Tx
 * [CMake](https://cmake.org/download/)
 * MinGW [i686-8.1.0-release-posix-dwarf-rt_v6-rev0.7z](https://nchc.dl.sourceforge.net/project/mingw-w64/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/8.1.0/threads-posix/dwarf/i686-8.1.0-release-posix-dwarf-rt_v6-rev0.7z)
 
+## 更新说明
+
+* 2019-12-09 FFT x坐标的刻度值自动定位到合适的位置
+![](img/2019-12-09.png)
