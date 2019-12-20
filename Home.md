@@ -5,9 +5,10 @@
 
 ## 编译好的二进制文件
 
-[Releases](https://github.com/shuai132/ScopeGUI/releases)
-
-包含macOS、Win32、Linux 和 STM32F103C8二进制文件
+* [ScopeGUI Releases](https://github.com/shuai132/ScopeGUI/releases)  
+桌面软件 包含macOS、Windows、Ubuntu
+* [ScopeMCU Releases](https://github.com/shuai132/ScopeMCU/releases)  
+芯片固件 STM32F103C8二进制bin和hex文件
 
 ```text
 ScopeGUI:     Linux
