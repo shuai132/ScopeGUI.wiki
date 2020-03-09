@@ -33,7 +33,7 @@ ScopeMCU.bin(hex): STM32F103C8Tx
 
 ## 编译环境:
 
-可参考: [CI](https://github.com/shuai132/ScopeGUI/blob/master/.github/workflows/build.yml)
+可参考: [CI](https://github.com/shuai132/ScopeGUI/blob/master/.github/workflows/)
 
 在macOS和Ubuntu下编译比较容易，Windows使用MinGW，链接如下:
 * [CMake](https://cmake.org/download/)
